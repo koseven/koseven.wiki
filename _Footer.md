@@ -1,0 +1,1 @@
+Koseven is an elegant, open source, and object oriented HMVC framework built using PHP7, by a team of volunteers based on defunct Kohana. It aims to be swift, secure, and small.
